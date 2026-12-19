@@ -16,17 +16,14 @@
   "author": "chick-p",
   "license": "MIT",
   "devDependencies": {
-    "@eslint/js": "^10.0.1",
     "@google/clasp": "^3.4.1",
     "@types/google-apps-script": "^2.0.18",
     "@types/jest": "^30.0.0",
-    "eslint": "^10.16.0",
-    "eslint-config-prettier": "^10.1.9",
-    "gts": "^7.0.0",
     "jest": "^30.5.2",
     "license-check-and-add": "^4.0.5",
     "ncp": "^2.0.0",
     "npm-run-all2": "^9.1.0",
+    "oxlint": "^1.98.0",
     "prettier": "^3.10.1",
     "rimraf": "^6.1.4",
     "rollup": "^4.69.2",
@@ -35,7 +32,6 @@
     "rollup-plugin-typescript2": "^0.37.0",
     "ts-jest": "^29.4.15",
     "turbo": "^2.11.13",
-    "typescript": "^6.0.3",
-    "typescript-eslint": "^8.74.0"
+    "typescript": "^6.0.3"
   }
 }

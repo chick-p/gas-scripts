@@ -2,7 +2,6 @@
   "ignore": [
     ".claspignore",
     ".editorconfig",
-    ".eslintignore",
     ".gitignore",
     ".prettierignore",
     "*.txt",
