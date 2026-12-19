@@ -31,7 +31,7 @@
     "rollup-plugin-license": "^3.7.2",
     "rollup-plugin-typescript2": "^0.37.0",
     "ts-jest": "^29.4.15",
-    "turbo": "^2.11.13",
+    "turbo": "^2.11.16",
     "typescript": "^6.0.3"
   }
 }
