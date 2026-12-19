@@ -17,7 +17,7 @@
   "license": "MIT",
   "devDependencies": {
     "@google/clasp": "^3.4.1",
-    "@types/google-apps-script": "^2.0.18",
+    "@types/google-apps-script": "^2.0.19",
     "@types/jest": "^30.0.0",
     "jest": "^30.5.2",
     "license-check-and-add": "^4.0.5",
