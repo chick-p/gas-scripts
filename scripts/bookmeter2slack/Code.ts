@@ -94,7 +94,7 @@ const postSlack_ = ({
   return response.getResponseCode() == 200;
 };
 
-// eslint-disable-next-line @typescript-eslint/no-unused-vars
+// oxlint-disable-next-line no-unused-vars
 function main(): void {
   if (BOOKMETER_USER_ID) {
     throw new Error("Required bookmater account");
@@ -109,7 +109,7 @@ function main(): void {
     return;
   }
 
-  // eslint-disable-next-line @typescript-eslint/no-unused-expressions
+  // oxlint-disable-next-line no-unused-expressions
   postSlack_({ books: yesterdayBooks, webhookUrl: SLACK_WEBHOOK_URL })
     ? "Success"
     : "Failed";

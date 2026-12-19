@@ -7,7 +7,7 @@
   "keywords": [],
   "scripts": {
     "clean": "rimraf build dist",
-    "lint": "pnpm run license && eslint --fix --no-error-on-unmatched-pattern src/ test/",
+    "lint": "pnpm run license && oxlint --fix src/",
     "bundle": "rollup --no-treeshake -c rollup.config.mjs",
     "create": "mkdir ./dist && clasp create --title spotify-release2slack --type standard --rootDir ./dist && mv ./dist/.clasp.json ./.clasp.json",
     "build": "pnpm run clean && pnpm run bundle && ncp appsscript.json dist/appsscript.json",

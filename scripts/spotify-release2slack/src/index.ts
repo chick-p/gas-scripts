@@ -14,7 +14,7 @@ export type Album = {
 // so album_type alone is not enough.
 const VARIOUS_ARTISTS_ID = '0LyfQWJT6nXafLPZqxe9Of';
 
-// eslint-disable-next-line @typescript-eslint/no-unused-vars
+// oxlint-disable-next-line no-unused-vars
 function main() {
   const today = Utilities.formatDate(new Date(), 'JST', 'yyyy-MM-dd');
   const propertiesService = PropertiesService.getScriptProperties();
