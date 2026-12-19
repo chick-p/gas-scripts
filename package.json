@@ -26,7 +26,7 @@
     "oxlint": "^1.98.0",
     "prettier": "^3.10.1",
     "rimraf": "^6.1.4",
-    "rollup": "^4.69.2",
+    "rollup": "^4.71.1",
     "rollup-plugin-cleanup": "^3.2.1",
     "rollup-plugin-license": "^3.7.2",
     "rollup-plugin-typescript2": "^0.37.0",
