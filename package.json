@@ -28,7 +28,7 @@
     "rimraf": "^6.1.6",
     "rollup": "^4.71.1",
     "rollup-plugin-cleanup": "^3.2.1",
-    "rollup-plugin-license": "^3.7.2",
+    "rollup-plugin-license": "^3.8.0",
     "rollup-plugin-typescript2": "^0.37.0",
     "ts-jest": "^29.4.15",
     "turbo": "^2.11.16",
