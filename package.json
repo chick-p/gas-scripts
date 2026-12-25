@@ -23,7 +23,7 @@
     "license-check-and-add": "^4.0.5",
     "ncp": "^2.0.0",
     "npm-run-all2": "^9.1.0",
-    "oxlint": "^1.98.0",
+    "oxlint": "^1.99.0",
     "prettier": "^3.10.3",
     "rimraf": "^6.1.5",
     "rollup": "^4.71.1",
